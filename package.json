@@ -43,7 +43,7 @@
     "tsdown": "0.23.0",
     "tsx": "^4.23.15",
     "typescript": "7.0.2",
-    "vite": "^6.4.5",
+    "vite": "^6.4.6",
     "vitest": "5.0.5"
   },
   "dependencies": {
@@ -55,7 +55,8 @@
     "axios": "1.20.0",
     "source-map-js": "1.2.2",
     "brace-expansion": "5.0.12",
-    "undici": "7.29.1",
+    "undici": "^7.30.5",
+    "ws": "^8.23.2",
     "@nx/devkit": "23.3.0",
     "@nx-devkit/typescript": {
       "typescript": "$typescript",
